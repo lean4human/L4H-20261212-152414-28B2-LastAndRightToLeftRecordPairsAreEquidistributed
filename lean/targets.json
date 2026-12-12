@@ -9,5 +9,34 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-152414-28B2-LastAndRightToLeftRecordPairsAreEquidistributed",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $n$ and all nonnegative integers $a,b$, prove the equality\n$$\n\\begin{aligned}\n&\\#\\{\\pi\\in S_n(23\\text{-}1\\text{-}4):\\operatorname{last}(\\pi)=a,\\ \\operatorname{rmax}(\\pi)=b\\}\\\\\n&\\qquad = \\#\\{e\\in I_n(12\\text{-}0):\\operatorname{last}(e)=a,\\ \\operatorname{rmin}(e)=b\\}.\n\\end{aligned}\n$$",
+          "title": "Lin and Fu’s conjecture on the joint distribution of the last statistic and right-to-left records",
+          "value": "The conjecture refines powered Catalan enumeration by specifying the number of right-to-left records at each value of the last statistic."
+        },
+        "zh": {
+          "statement": "证明对每个正整数 $n$ 和任意非负整数 $a,b$，都有\n$$\n\\begin{aligned}\n&\\#\\{\\pi\\in S_n(23\\text{-}1\\text{-}4):\\operatorname{last}(\\pi)=a,\\ \\operatorname{rmax}(\\pi)=b\\}\\\\\n&\\qquad = \\#\\{e\\in I_n(12\\text{-}0):\\operatorname{last}(e)=a,\\ \\operatorname{rmin}(e)=b\\}.\n\\end{aligned}\n$$",
+          "title": "Lin 与 Fu 关于末项统计量和从右到左极值个数联合分布的猜想",
+          "value": "这个猜想细化了幂卡特兰数的计数问题，比较末项统计量取每个值时，从右到左极值个数的分布。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Zhicong Lin",
+          "Shishuo Fu"
+        ],
+        "locator": "Section Four, page eleven, Conjecture Four dot Three.",
+        "path": "README.md",
+        "prior_credit": "Andrew M. Baxter and Mark Shattuck posed the earlier total-count conjecture. Zhicong Lin and Shishuo Fu report checks through length nine and give a Bell-number count for the slice with last statistic zero. Nicholas Beaton and Nathan Britt establish the total count and prove a joint distribution result for the number of right-to-left minima, the number of left-to-right minima, and the number of ascents on the permutation side.",
+        "revision": "b9a2b4b7857d3de27be8e813e0f0873d565390ad",
+        "sha256": "313584e4534b6fc5cbf250a69c66e37fddcd64c983be66ab03ae0f8ce8c2a029"
+      },
+      "state": "preparing",
+      "target_digest": "a028cf4a2ea0301d320552ab3c9d277199fe5ad87206c70e472a10b0253cb5a3"
+    }
+  }
 }
