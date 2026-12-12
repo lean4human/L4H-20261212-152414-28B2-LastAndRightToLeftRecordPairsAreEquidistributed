@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At the first binder value zero the represented length is one. Unrealized statistic values produce empty fibers.",
+      "clause": "positive-length-and-statistic-values",
+      "conclusion": "For each length and each ordered pair of values the target compares the two fiber cardinalities.",
+      "definitions": "The successor is used in both finite object domains. The remaining natural binders denote the last statistic and record count, respectively.",
+      "dependencies": "Natural numbers encode the quantifiers and the successor embeds the positive lengths. The length convention is shared by both sides of the equality.",
+      "hypotheses": "Positive length is the only length restriction. Neither statistic value is constrained to its realized range.",
+      "nonvacuity": "At length one, the unique permutation and unique inversion sequence both realize last statistic zero and record count one.",
+      "quantifiers": "The first binder ranges over natural numbers, and its successor ranges over all positive lengths exactly once. The next two binders range independently over all nonnegative values.",
+      "scope_and_credit": "This expands the joint distribution in Lin and Fu's Conjecture Four dot Three, page eleven, at each positive length.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Lengths below four have no eligible quadruple. At larger lengths the last two positions can be adjacent or separated.",
+      "clause": "permutation-domain-and-vincular-avoidance",
+      "conclusion": "The predicate retains exactly the words with no occurrence, with value ranks two, three, one, four in index order.",
+      "definitions": "Adding one to each permutation value gives the one-based permutation word. The next index must be the first index plus one, and the remaining two indices follow in strict order.",
+      "dependencies": "Finite permutation bijectivity supplies distinct values and the one-based conversion preserves strict order. The target applies the predicate to that converted word on line twenty-eight.",
+      "hypotheses": "An occurrence requires successively ordered positions, adjacency of the first two, and all three strict value comparisons in the pattern.",
+      "nonvacuity": "The increasing permutation avoids the configuration at every positive length since a later value cannot be smaller than the first.",
+      "quantifiers": "The ambient permutation ranges over all bijections on the finite index set. The avoidance predicate excludes every quadruple of valid indices with the specified constraints.",
+      "scope_and_credit": "Lin and Fu's vincular pattern convention on page two supplies the adjacency requirement and Conjecture Four dot Three supplies the permutation class.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At lengths one or two the triple cannot occur. Equal entries cannot serve as two distinct ranks of the forbidden pattern.",
+      "clause": "inversion-domain-and-vincular-avoidance",
+      "conclusion": "The predicate retains exactly the inversion sequences in the paper's avoiding class, with value ranks one, two, zero in index order.",
+      "definitions": "At a zero-based index the finite value type has size that index plus one. Its natural value is below the corresponding one-based position, as required.",
+      "dependencies": "The finite dependent product supplies the domain bounds and the word map extracts the values. The target applies the avoidance predicate to this word on line thirty-two.",
+      "hypotheses": "An occurrence needs an adjacent rise and a strictly smaller later entry. The dependent domain separately imposes the inversion bound at every position.",
+      "nonvacuity": "The all-zero inversion sequence lies in the dependent product and avoids the pattern at every positive length.",
+      "quantifiers": "The sequence ranges over a dependent finite product with one value at each valid position. The avoidance predicate excludes every eligible triple of valid indices.",
+      "scope_and_credit": "The inversion bound appears in Section One on page one. Page two explicitly gives the strict inequalities for the adjacent pattern.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The final index is the unique position at length one. A final permutation value equal to the length gives statistic zero, as does an inversion word with final entry zero.",
+      "clause": "last-statistics",
+      "conclusion": "The two fiber predicates compare their respective last statistics with the same first statistic parameter.",
+      "definitions": "The permutation statistic subtracts its one-based final value from its length. The inversion statistic is the natural value at the final position itself.",
+      "dependencies": "The extracted permutation values are one-based, the inversion values are natural entries, and the final finite index is shared by the two words.",
+      "hypotheses": "A permutation final value lies between one and the length inclusive, so subtraction in natural numbers agrees with ordinary nonnegative subtraction.",
+      "nonvacuity": "The increasing permutation and all-zero inversion sequence realize last statistic zero at every positive length.",
+      "quantifiers": "Each word from either finite class has a last position because its length is the successor of a natural number.",
+      "scope_and_credit": "Section Three subsection Two on page nine defines both last statistics, which Conjecture Four dot Three uses as the first coordinates.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The last position is counted because it has no later positions. A position followed by a larger value is excluded.",
+      "clause": "strict-right-to-left-maxima",
+      "conclusion": "The subtype cardinality counts strict right-to-left maxima. The permutation fiber equates that cardinality to its second statistic parameter.",
+      "definitions": "The Lean test requires each later word value to be strictly smaller than the value at the counted position.",
+      "dependencies": "The statistic uses the finite index set and strict natural order. The permutation word is the one-based word constructed from its bijection.",
+      "hypotheses": "The right-hand indices must lie strictly later in the word. There is no further restriction on the counted position.",
+      "nonvacuity": "At every positive length the permutation record count is at least one, and an increasing permutation has exactly one such record.",
+      "quantifiers": "The counted positions range over all valid indices. At a given position the comparison is required for every strictly later position.",
+      "scope_and_credit": "Section Three subsection Two on page nine names the permutation right-to-left maxima statistic used in Conjecture Four dot Three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The last position always counts. In an all-zero word every earlier position fails the strict comparison with the last entry.",
+      "clause": "strict-right-to-left-minima",
+      "conclusion": "The subtype cardinality counts strict right-to-left minima. The inversion-sequence fiber equates it to the same second statistic parameter.",
+      "definitions": "The Lean test requires the current value to be strictly below every later value, which is the right-to-left minimum convention here.",
+      "dependencies": "The predicate uses finite indices and the natural values of the inversion sequence. Its inequalities use the same order as the word comparisons in the source.",
+      "hypotheses": "The indices to compare with must lie strictly later. Equal entries can occur in inversion sequences and a later tie rules out the earlier position.",
+      "nonvacuity": "The final position supplies at least one right-to-left minimum at each positive length. The all-zero sequence achieves exactly one.",
+      "quantifiers": "The counted positions range over all valid indices. The comparison is required for each index strictly to the right of the counted position.",
+      "scope_and_credit": "Proposition Three dot Four on page nine names the inversion-sequence right-to-left minimum statistic, used in Conjecture Four dot Three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The pair with record count zero has empty fibers at positive lengths. When the last statistic is zero on either side, only the last position can be the required strict record.",
+      "clause": "joint-fiber-cardinality-equality",
+      "conclusion": "The asserted equality is the full joint distribution, with the two conditions imposed simultaneously in each subtype.",
+      "definitions": "Both sides are cardinalities of finite subtypes. Each object must avoid its prescribed pattern and realize both components of the specified pair.",
+      "dependencies": "The target uses finite permutations, finite dependent sequences, strict comparisons and natural cardinalities. It assumes no correspondence map or counting theorem.",
+      "hypotheses": "The permutation side uses complemented last value and right-to-left maxima. The inversion side uses the last entry and right-to-left minima.",
+      "nonvacuity": "The fiber with last statistic zero and record count one is inhabited on both sides, already at the smallest length.",
+      "quantifiers": "The equality is universal across all positive lengths and all ordered pairs of nonnegative statistic values.",
+      "scope_and_credit": "Conjecture Four dot Three is stated by Lin and Fu. The Bell-number identity is a special case and the later discussion of a succession rule is a separate construction question.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "64d78a50d783c95b4350e8e5bb9eeb44bc30db338d8328978a64c6ae9cae0187",
+  "repository": "lean4human/L4H-20261212-152414-28B2-LastAndRightToLeftRecordPairsAreEquidistributed",
+  "reviewer_operation": "site-review-riDDeSHaQibqOUaIw3vaAmRXzlsFhWNcumvkH14x4BQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I compared the whole Conjecture Four dot Three and the definitions it uses with the frozen manuscript and Lean declaration. The length range, both finite object classes, both adjacency requirements, each last statistic and each strict right-to-left record count are accounted for. The final equality ranges over the full ordered pair of statistic values in every positive length.",
+  "source_digest": "313584e4534b6fc5cbf250a69c66e37fddcd64c983be66ab03ae0f8ce8c2a029",
+  "target_id": "proposition"
+}
